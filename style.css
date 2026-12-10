@@ -1,0 +1,173 @@
+/* Base Reset & Typography */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background-color: #fff;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+/* Links */
+a {
+  color: #0056b3;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Navigation */
+nav {
+  margin-bottom: 2.5rem;
+  font-size: 0.95rem;
+  color: #666;
+}
+
+nav a {
+  margin: 0 0.25rem;
+}
+
+nav a:first-child {
+  margin-left: 0;
+}
+
+/* Horizontal Dividers */
+hr {
+  border: 0;
+  border-top: 1px solid #eaeaea;
+  margin: 2rem 0;
+}
+
+/* Bio / Header Section */
+.bio-section {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+.profile-pic {
+  width: 145px;
+  height: 145px;
+  object-fit: cover;
+  border-radius: 6px;
+  background-color: #f0f0f0;
+  flex-shrink: 0;
+}
+
+.bio-text h1 {
+  margin: 0 0 0.2rem 0;
+  font-size: 1.85rem;
+  line-height: 1.2;
+}
+
+.subtitle {
+  margin: 0 0 0.75rem 0;
+  color: #555;
+  font-size: 1rem;
+}
+
+.bio-text p {
+  margin: 0.5rem 0;
+}
+
+/* Sections & Entries */
+h2 {
+  font-size: 1.25rem;
+  margin: 0 0 1.25rem 0;
+  color: #111;
+}
+
+.entry {
+  margin-bottom: 1.25rem;
+}
+
+.entry:last-child {
+  margin-bottom: 0;
+}
+
+.entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.date {
+  color: #666;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.tag {
+  font-size: 0.85rem;
+  color: #666;
+  font-weight: normal;
+}
+
+.entry p {
+  margin: 0.3rem 0 0 0;
+  color: #333;
+}
+
+.entry ul {
+  margin: 0.4rem 0 0 0;
+  padding-left: 1.2rem;
+}
+
+.entry li {
+  margin-bottom: 0.25rem;
+}
+
+.coursework {
+  font-size: 0.95rem;
+}
+
+/* 3-Column Travel Photo Grid */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 1rem;
+}
+
+.gallery img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 4px;
+  background-color: #f0f0f0;
+  display: block;
+}
+
+/* Footer */
+footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid #eaeaea;
+  font-size: 0.85rem;
+  color: #777;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+  .bio-section {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .entry-header {
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

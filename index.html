@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Mercer — Software Engineer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <nav>
+    <a href="#about">About</a> ·
+    <a href="#experience">Experience</a> ·
+    <a href="#projects">Projects</a> ·
+    <a href="#education">Education</a> ·
+    <a href="#travel">Travel</a>
+  </nav>
+
+  <!-- Header / Bio -->
+  <header id="about" class="bio-section">
+    <img src="images/profile.jpg" alt="Alex Mercer" class="profile-pic">
+    <div class="bio-text">
+      <h1>Alex Mercer</h1>
+      <p class="subtitle">Software Engineer · Distributed Systems & Backend</p>
+      <p>
+        I build reliable backend services, developer tools, and low-latency data pipelines. 
+        Currently interested in cloud infrastructure, systems programming, and open-source software.
+      </p>
+      <p class="links">
+        <a href="cv.pdf" target="_blank"><strong>CV (PDF)</strong></a> ·
+        <a href="https://github.com/" target="_blank">GitHub</a> ·
+        <a href="https://linkedin.com/" target="_blank">LinkedIn</a> ·
+        <a href="mailto:alex@example.com">Email</a>
+      </p>
+    </div>
+  </header>
+
+  <hr>
+
+  <!-- Professional Experience -->
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <div class="entry">
+      <div class="entry-header">
+        <strong>Backend Software Engineer · CloudScale Systems</strong>
+        <span class="date">2024 – Present</span>
+      </div>
+      <ul>
+        <li>Designed and deployed a high-throughput event ingestion service in Go handling 45k requests/sec.</li>
+        <li>Reduced PostgreSQL query latency by 40% across core billing endpoints through index optimization and caching.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <strong>Software Engineering Intern · DataFlow Labs</strong>
+        <span class="date">Summer 2023</span>
+      </div>
+      <ul>
+        <li>Built an internal CLI tool in Rust to automate Kubernetes staging environment provisioning.</li>
+        <li>Wrote integration test suites and CI pipelines, cutting deployment rollback incidents by 25%.</li>
+      </ul>
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="entry">
+      <div class="entry-header">
+        <div>
+          <strong>MiniRaft</strong> <span class="tag">[Academic]</span>
+        </div>
+        <span class="links">
+          <a href="https://github.com/" target="_blank">Code</a>
+        </span>
+      </div>
+      <p>Fault-tolerant distributed key-value store implementing the Raft consensus algorithm in Go.</p>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <div>
+          <strong>LogPulse</strong> <span class="tag">[Personal]</span>
+        </div>
+        <span class="links">
+          <a href="https://github.com/" target="_blank">Code</a> ·
+          <a href="#" target="_blank">Demo</a>
+        </span>
+      </div>
+      <p>Lightweight terminal log viewer and real-time anomaly highlighter written in Python and SQLite.</p>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <div>
+          <strong>TinyCompiler</strong> <span class="tag">[Academic]</span>
+        </div>
+        <span class="links">
+          <a href="https://github.com/" target="_blank">Code</a>
+        </span>
+      </div>
+      <p>Lexing, parsing, and x86-64 code generation for a statically typed C-like subset in C++.</p>
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- Education & Coursework -->
+  <section id="education">
+    <h2>Education</h2>
+
+    <div class="entry">
+      <div class="entry-header">
+        <strong>M.Sc. in Computer Science & Engineering · École Polytechnique Fédérale</strong>
+        <span class="date">2021 – 2024</span>
+      </div>
+      <p class="coursework">
+        <strong>Relevant Coursework:</strong> Distributed Systems, Operating Systems, Algorithms & Data Structures, 
+        Compilers, Computer Networks, Machine Learning, Database Internals, Cryptography.
+      </p>
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- Hobbies & Travel Gallery -->
+  <section id="travel">
+    <h2>Hobbies & Travel</h2>
+    <p>
+      Outside of engineering, I enjoy trail running, film photography, and exploring new cities. 
+      Here are a few snapshots from recent trips:
+    </p>
+
+    <div class="gallery">
+      <img src="images/travel/photo1.jpg" alt="Kyoto, Japan" loading="lazy">
+      <img src="images/travel/photo2.jpg" alt="Dolomites, Italy" loading="lazy">
+      <img src="images/travel/photo3.jpg" alt="Lisbon, Portugal" loading="lazy">
+      <img src="images/travel/photo4.jpg" alt="Reykjavik, Iceland" loading="lazy">
+      <img src="images/travel/photo5.jpg" alt="Annecy, France" loading="lazy">
+      <img src="images/travel/photo6.jpg" alt="Edinburgh, Scotland" loading="lazy">
+    </div>
+  </section>
+
+  <footer>
+    <p>Last updated: December 2026</p>
+  </footer>
+
+</body>
+</html>
